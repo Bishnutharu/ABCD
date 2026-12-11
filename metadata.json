@@ -1,0 +1,6 @@
+{
+  "name": "AB IT SUPPORT",
+  "description": "Complete IT support, computer hardware and chip-level repair, CCTV surveillance, and enterprise networking solutions in Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
